@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>云途旅行 · 发现世界之美</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a href="#" class="logo">
+        <span class="logo-icon">✈</span>
+        云途旅行
+      </a>
+      <ul class="nav-links">
+        <li><a href="#destinations">热门目的地</a></li>
+        <li><a href="#tours">精选线路</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#reviews">用户评价</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-ghost">登录</a>
+        <a href="#" class="btn btn-primary">免费咨询</a>
+      </div>
+      <button class="menu-toggle" aria-label="打开菜单">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="hero-tag">专业定制 · 安心出行</p>
+        <h1>让每一次出发<br>都成为难忘的回忆</h1>
+        <p class="hero-desc">深耕全球 80+ 目的地，10 年品质服务，为您打造专属旅行体验</p>
+
+        <form class="search-box" id="searchForm">
+          <div class="search-field">
+            <label for="destination">目的地</label>
+            <input type="text" id="destination" placeholder="想去哪里？" value="日本 · 东京">
+          </div>
+          <div class="search-field">
+            <label for="date">出发日期</label>
+            <input type="date" id="date">
+          </div>
+          <div class="search-field">
+            <label for="travelers">人数</label>
+            <select id="travelers">
+              <option value="1">1 人</option>
+              <option value="2" selected>2 人</option>
+              <option value="3">3 人</option>
+              <option value="4">4 人</option>
+              <option value="5+">5 人及以上</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-search">搜索行程</button>
+        </form>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>50万+</strong>
+            <span>满意客户</span>
+          </div>
+          <div class="stat">
+            <strong>80+</strong>
+            <span>覆盖国家</span>
+          </div>
+          <div class="stat">
+            <strong>4.9</strong>
+            <span>用户评分</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinations section" id="destinations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">热门目的地</span>
+          <h2>探索世界的精彩角落</h2>
+          <p>精选当季最受欢迎的目的地，开启您的下一段旅程</p>
+        </div>
+        <div class="dest-grid">
+          <article class="dest-card dest-card--large">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80" alt="日本京都">
+            <div class="dest-card-content">
+              <span class="dest-tag">亚洲</span>
+              <h3>日本</h3>
+              <p>从樱花季到红叶狩，感受千年文化与自然之美</p>
+              <a href="#" class="dest-link">查看线路 →</a>
+            </div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="法国巴黎">
+            <div class="dest-card-content">
+              <span class="dest-tag">欧洲</span>
+              <h3>法国</h3>
+              <p>浪漫之都，艺术与美食的殿堂</p>
+              <a href="#" class="dest-link">查看线路 →</a>
+            </div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="阿联酋迪拜">
+            <div class="dest-card-content">
+              <span class="dest-tag">中东</span>
+              <h3>迪拜</h3>
+              <p>沙漠与现代的极致碰撞</p>
+              <a href="#" class="dest-link">查看线路 →</a>
+            </div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600&q=80" alt="意大利威尼斯">
+            <div class="dest-card-content">
+              <span class="dest-tag">欧洲</span>
+              <h3>意大利</h3>
+              <p>文艺复兴与地中海阳光</p>
+              <a href="#" class="dest-link">查看线路 →</a>
+            </div>
+          </article>
+          <article class="dest-card">
+            <img src="https://images.unsplash.com/photo-1506929562879-bb421027f6a9?w=600&q=80" alt="马尔代夫">
+            <div class="dest-card-content">
+              <span class="dest-tag">海岛</span>
+              <h3>马尔代夫</h3>
+              <p>碧海蓝天，蜜月度假首选</p>
+              <a href="#" class="dest-link">查看线路 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tours section" id="tours">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">精选线路</span>
+          <h2>当季热卖 · 限时优惠</h2>
+          <p>专业策划师精心打磨，性价比与体验感兼得</p>
+        </div>
+        <div class="tour-grid">
+          <article class="tour-card">
+            <div class="tour-badge">热卖</div>
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="东京大阪6日游">
+            <div class="tour-card-body">
+              <div class="tour-meta">
+                <span>6 天 5 晚</span>
+                <span>·</span>
+                <span>含机票</span>
+              </div>
+              <h3>东京 · 大阪经典 6 日游</h3>
+              <p>浅草寺、富士山、环球影城，一次玩遍关西关东</p>
+              <div class="tour-footer">
+                <div class="tour-price">
+                  <span class="price-from">起</span>
+                  <strong>¥6,999</strong>
+                  <span class="price-old">¥8,499</span>
+                </div>
+                <a href="#" class="btn btn-outline">立即预订</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour-card">
+            <div class="tour-badge tour-badge--new">新品</div>
+            <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80" alt="冰岛极光之旅">
+            <div class="tour-card-body">
+              <div class="tour-meta">
+                <span>8 天 7 晚</span>
+                <span>·</span>
+                <span>小团出行</span>
+              </div>
+              <h3>冰岛极光追光 8 日深度游</h3>
+              <p>蓝湖温泉、黄金圈、黑沙滩，邂逅北极光</p>
+              <div class="tour-footer">
+                <div class="tour-price">
+                  <span class="price-from">起</span>
+                  <strong>¥18,800</strong>
+                </div>
+                <a href="#" class="btn btn-outline">立即预订</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour-card">
+            <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?w=600&q=80" alt="泰国清迈">
+            <div class="tour-card-body">
+              <div class="tour-meta">
+                <span>5 天 4 晚</span>
+                <span>·</span>
+                <span>纯玩无购物</span>
+              </div>
+              <h3>清迈 · 普吉岛双城 5 日游</h3>
+              <p>泰式 SPA、大象保护营、斯米兰出海</p>
+              <div class="tour-footer">
+                <div class="tour-price">
+                  <span class="price-from">起</span>
+                  <strong>¥4,299</strong>
+                  <span class="price-old">¥5,199</span>
+                </div>
+                <a href="#" class="btn btn-outline">立即预订</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="about">
+      <div class="container">
+        <div class="features-grid">
+          <div class="features-text">
+            <span class="section-tag">为什么选择云途</span>
+            <h2>十年专注，只为更好的旅行</h2>
+            <p>我们不只是卖行程，更是您旅途中的可靠伙伴。从方案定制到返程跟进，全程管家式服务。</p>
+            <ul class="feature-list">
+              <li>
+                <span class="feature-icon">🛡️</span>
+                <div>
+                  <strong>全程保障</strong>
+                  <p>正规资质，旅游意外险全覆盖，24 小时紧急响应</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">🎯</span>
+                <div>
+                  <strong>私人定制</strong>
+                  <p>资深策划师 1 对 1 沟通，量身打造专属行程</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">💎</span>
+                <div>
+                  <strong>品质甄选</strong>
+                  <p>严选当地四星及以上酒店，拒绝强制购物</p>
+                </div>
+              </li>
+              <li>
+                <span class="feature-icon">📞</span>
+                <div>
+                  <strong>专属顾问</strong>
+                  <p>行前、行中、行后全程跟进，随时解答疑问</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="features-visual">
+            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=700&q=80" alt="旅行体验">
+            <div class="features-card">
+              <strong>98%</strong>
+              <span>客户复购率</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">用户评价</span>
+          <h2>听听他们怎么说</h2>
+        </div>
+        <div class="review-grid">
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>「日本樱花季行程安排得非常合理，导游专业又贴心，酒店位置也很棒。下次还会选择云途！」</p>
+            <footer>
+              <img src="https://i.pravatar.cc/48?img=1" alt="">
+              <div>
+                <strong>林小姐</strong>
+                <span>东京 6 日游 · 2025.04</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>「冰岛极光之旅超出预期！小团出行体验很好，摄影师领队帮我们拍了很多大片，强烈推荐。」</p>
+            <footer>
+              <img src="https://i.pravatar.cc/48?img=12" alt="">
+              <div>
+                <strong>张先生</strong>
+                <span>冰岛 8 日游 · 2025.02</span>
+              </div>
+            </footer>
+          </blockquote>
+          <blockquote class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>「带父母去泰国，顾问特别耐心，行程节奏适中，没有任何购物点。父母玩得很开心！」</p>
+            <footer>
+              <img src="https://i.pravatar.cc/48?img=5" alt="">
+              <div>
+                <strong>王女士</strong>
+                <span>清迈普吉 5 日游 · 2025.01</span>
+              </div>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta section">
+      <div class="container">
+        <div class="cta-box">
+          <h2>准备好开始您的旅程了吗？</h2>
+          <p>留下联系方式，专属顾问将在 30 分钟内与您联系</p>
+          <form class="cta-form" id="ctaForm">
+            <input type="text" placeholder="您的姓名" required>
+            <input type="tel" placeholder="手机号码" required>
+            <button type="submit" class="btn btn-primary">免费获取方案</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon">✈</span>
+            云途旅行
+          </a>
+          <p>让旅行更简单，让回忆更珍贵</p>
+          <div class="social-links">
+            <a href="#" aria-label="微信">微信</a>
+            <a href="#" aria-label="微博">微博</a>
+            <a href="#" aria-label="小红书">小红书</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>热门目的地</h4>
+          <ul>
+            <li><a href="#">日本</a></li>
+            <li><a href="#">泰国</a></li>
+            <li><a href="#">欧洲</a></li>
+            <li><a href="#">马尔代夫</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>服务支持</h4>
+          <ul>
+            <li><a href="#">常见问题</a></li>
+            <li><a href="#">退改政策</a></li>
+            <li><a href="#">签证指南</a></li>
+            <li><a href="#">联系我们</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>联系我们</h4>
+          <p>客服热线：400-888-9999</p>
+          <p>工作时间：9:00 - 21:00</p>
+          <p>邮箱：service@yuntu.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 云途旅行 Yuntu Travel. 保留所有权利.</p>
+        <p>沪 ICP 备 12345678 号 · 旅行社经营许可证 L-SH-CJ00001</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
